@@ -1,1 +1,296 @@
-[00:00:03.435] Server  LOG     ✓ Ready in 2.9s
+[00:00:01.682] Server  LOG     ✓ Ready in 1141ms
+[00:00:28.664] Server  ERROR   ⨯ ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+
+
+[00:00:28.673] Server  WARN    ⚠ ./marmoleria-santa-catalina/tailwind.config.ts:135:15
+Module not found: Can't resolve 'tailwindcss-animate'
+  133 |         },
+  134 |     },
+> 135 |     plugins: [require("tailwindcss-animate")],
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  136 | }
+  137 |
+  138 | export default config
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:30.104] Server  WARN    ⚠ ./marmoleria-santa-catalina/tailwind.config.ts:135:15
+Module not found: Can't resolve 'tailwindcss-animate'
+  133 |         },
+  134 |     },
+> 135 |     plugins: [require("tailwindcss-animate")],
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  136 | }
+  137 |
+  138 | export default config
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:30.116] Browser ERROR   uncaughtError: Error: ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+
+
+[00:00:31.579] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:00:31.579] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:00:31.579] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:02.515] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:03.006] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:03.164] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:03.779] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:03.882] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:07.627] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:07.627] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:08.090] Browser ERROR   ./marmoleria-santa-catalina/app/globals.css
+Error evaluating Node.js code
+Error: Cannot find module 'tailwindcss-animate'
+Require stack:
+- /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts
+    [at Function._resolveFilename (node:internal/modules/cjs/loader:1401:15)]
+    [at Function.resolve (node:internal/modules/helpers:145:19)]
+    [at _resolve (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:246378)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249092)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/tailwind.config.ts:135:15]
+    [at evalModule (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:251913)]
+    [at jiti (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/jiti/dist/jiti.js:1:249841)]
+    [at /Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:53:30]
+    [at loadConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/load-config.js:55:6)]
+    [at getTailwindConfig (/Users/rami/development/Proyectos/santa catalina web/marmoleria-santa-catalina/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:74:116)]
+
+Import trace:
+  Client Component Browser:
+    ./marmoleria-santa-catalina/app/globals.css [Client Component Browser]
+    ./marmoleria-santa-catalina/app/layout.tsx [Server Component]
+[00:01:11.158] Server  LOG     ✓ Compiled in 3.1s
